@@ -1,16 +1,15 @@
 # Entorno virtual
 Instalar Python 3.6.6 : ```pyenv install 3.6.6 ```
 
-Configurar un entorno virtual para el proyecto: ```pyenv virtualenv 3.6.6 company-s-catalog-of-products```
+Configurar un entorno virtual para el proyecto: ```pyenv virtualenv 3.6.6 arquitecturas-paralelas```
 
-Crear un archivo ```.python-version``` en el root del directorio del proyecto y escribir en la primera linea del archivo ```company-s-catalog-of-products``` para que el entorno se active automáticamente.
+Crear un archivo ```.python-version``` en el root del directorio del proyecto y escribir en la primera linea del archivo ```arquitecturas-paralelas``` para que el entorno se active automáticamente.
 
 ## Pycharm - Configurar instalación de dependencias
 Para que las dependencias instaladas en nuestro entorno virtual sean reflejadas en nuestra ide de pycharm debemos:  
-* Entrar a ```settings -> Project: Company-s-catalog-of-products -> Project interpreter```.  
+* Entrar a ```settings -> Project: arquitecturas-paralelas -> Project interpreter```.  
 * Luego tocar ```rueda de herramientas -> add```.  
-* Luego seleccionar ```existing enviroment -> interpreter -> /home/sebastian/.pyenv/versions/company-s-catalog-of-products/bin/python/```.
+* Luego seleccionar ```existing enviroment -> interpreter -> /home/sebastian/.pyenv/versions/arquitecturas-paralelas/bin/python/```.
 
 ## Instalar dependencias: 
 * ```sh scripts/install.sh```
-
